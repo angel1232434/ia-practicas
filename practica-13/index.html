@@ -1,70 +1,150 @@
-<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Práctica 13. El laboratorio de prompts · Grupo 1</title>
-<style>
-body{font-family:system-ui,Arial,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}
-h1{color:#1a237e}h2{color:#1a237e;border-bottom:2px solid #c5cae9;padding-bottom:.2rem;margin-top:2rem}
-table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:.4rem .6rem;text-align:left;vertical-align:top}th{background:#e8eaf6}
-blockquote{background:#f5f5f5;border-left:4px solid #7986cb;margin:1rem 0;padding:.5rem 1rem}
-</style></head><body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Practica 13 - Grupo 1</title>
+</head>
+<body>
 <h1>Práctica 13. El laboratorio de prompts</h1>
-<p><b>Módulo:</b> 13. Aplicaciones e ingeniería de prompts · <b>Grupo:</b> 1</p>
-<p><b>Escenario:</b> preparar un examen de Historia de 2.º de Bachillerato sobre la Segunda República Española (1931-1936).<br>
-<b>Restricción obligatoria:</b> el examen debe durar 90 minutos y tener exactamente tres partes.<br>
-<b>Asistentes (nube):</b> ChatGPT y Google Gemini.<br>
-<b>Equipo de trabajo:</b> equipo 1.</p>
+<p>Módulo 13. Aplicaciones e ingeniería de prompts<br>
+Grupo: 1<br>
+Equipo de trabajo: equipo 1</p>
+
+<p>Nuestro ejemplo es el de preparar un examen de Historia de 2.º de Bachillerato sobre la Segunda República Española (1931-1936) y lo resolvimos con los asistentes en la nube ChatGPT y Google Gemini.</p>
 
 <h2>1. Prompt débil</h2>
-<blockquote>Ayúdame a preparar un examen de Historia de 2º de Bachillerato sobre la segunda república</blockquote>
-<p>ChatGPT devolvió un cuestionario genérico y una lista de 6 consejos para memorizar. No generó un examen. Respuesta: <a href="https://chatgpt.com/share/6b1c2c83-21b4-83eb-95b2-cdd0ddcaef14">enlace compartido</a>.</p>
+<p>Ayudame a preparar un examen de Historia de 2º de Bachillerato sobre la segunda republica</p>
+<p>La respuesta de ChatGPT fue darnos un cuestionario para poder preparar el examen y una lista de 6 puntos de consejos a memorizar.</p>
+<p>Enlace: <a href="https://chatgpt.com/share/6b1c2c83-21b4-83eb-95b2-cdd0ddcaef14">https://chatgpt.com/share/6b1c2c83-21b4-83eb-95b2-cdd0ddcaef14</a></p>
 
-<h2>2. Prompt estructurado (Rol-Tarea-Formato con restricciones)</h2>
-<blockquote>
-<b>Rol:</b> actúa como un profesor de Historia de España de 2.º de Bachillerato.<br>
-<b>Tarea:</b> crea un examen sobre la Segunda República Española (1931-1936) que incluya preguntas sobre su proclamación, la Constitución de 1931, las principales reformas, el bienio reformista, el bienio conservador y el Frente Popular.<br>
-<b>Formato:</b> elabora un examen con 10 preguntas variadas, incluyendo preguntas cortas y preguntas de desarrollo.<br>
-<b>Restricciones:</b> el examen debe durar 90 minutos y tener exactamente tres partes.
-</blockquote>
-<p>ChatGPT generó un examen de 10 preguntas en 3 partes (preguntas cortas, análisis histórico y desarrollo), de 90 minutos y sobre 10 puntos. Incluye tabla de tiempos y notas y criterios de corrección. Cubre todo el temario pedido, incluida la Revolución de Octubre de 1934. Respuesta: <a href="https://chatgpt.com/share/6b2553da-c0f8-83ed-9b0b-6436b353aed3">enlace compartido</a>.</p>
+<h2>2. Prompt estructurado</h2>
+<p>Actúa como un profesor de Historia de España de 2.º de Bachillerato.<br>
+Tarea: Crea un examen sobre la Segunda República Española (1931-1936) que incluya preguntas sobre su proclamación, la Constitución de 1931, las principales reformas, el bienio reformista, el bienio conservador y el Frente Popular.<br>
+Formato: Elabora un examen con 10 preguntas variadas, incluyendo preguntas cortas y preguntas de desarrollo.<br>
+Restricciones: el examen debe durar 90 minutos y tener exactamente tres partes.</p>
+<p>ChatGPT generó un examen completo de 10 preguntas divididas exactamente en 3 partes (Preguntas cortas, Análisis histórico y Desarrollo), de 90 minutos y sobre 10 puntos, con tabla de tiempos/notas y criterios de corrección.</p>
+<p>Enlace: <a href="https://chatgpt.com/share/6b2553da-c0f8-83ed-9b0b-6436b353aed3">https://chatgpt.com/share/6b2553da-c0f8-83ed-9b0b-6436b353aed3</a></p>
 
 <h2>3. Meta-prompt</h2>
-<p>Se pidió al asistente que hiciera preguntas y redactara el mejor prompt. Nuestras respuestas fueron:</p>
-<blockquote>Nivel: 2.º de Bachillerato · Temario: toda la Segunda República (1931-1936) · Dificultad: alta (tipo EBAU) · Número de preguntas: 20 · Formatos: desarrollo, tipo test, comentario de texto, cronología y fechas · Enfoque: equilibrado · Corrección: detallada, con nota y explicación de errores · Modalidad: una pregunta cada vez, sin mostrar las respuestas.</blockquote>
-<p>El asistente escribió un prompt muy largo y estricto (bloques A-D, alternancia de formatos, criterios de corrección EBAU, evaluación final sobre 10 y arranque directo con la pregunta 1/20). Conversación: <a href="https://chatgpt.com/share/6b25567e-2b94-83eb-aceb-2c09d3e9d46e">enlace compartido</a>.</p>
+<p>Nuestras respuestas a las preguntas del asistente:</p>
+<p>Nivel: 2.º de Bachillerato<br>
+Temario: Toda la Segunda República (1931-1936)<br>
+Dificultad: Alto (exigente, tipo Selectividad/EBAU)<br>
+Número de preguntas: 20<br>
+Formatos: Desarrollo, Tipo test, Comentario de texto, Cronología y fechas<br>
+Enfoque: Equilibrado: todos los acontecimientos y etapas<br>
+Corrección: Corrección detallada, nota y explicación de errores<br>
+Modalidad: Una pregunta cada vez, sin mostrar las respuestas</p>
+<p>Generó una especificación larga y estricta (bloques A-D, alternancia de formatos, criterios EBAU, evaluación sobre 10 y orden de arrancar con la pregunta 1/20 sin dar pistas ni soluciones).</p>
+<p>Enlace: <a href="https://chatgpt.com/share/6b25567e-2b94-83eb-aceb-2c09d3e9d46e">https://chatgpt.com/share/6b25567e-2b94-83eb-aceb-2c09d3e9d46e</a></p>
 
-<h2>4. Otro asistente (Google Gemini)</h2>
-<p>El mismo planteamiento en Gemini generó un test interactivo para que lo hiciera el alumno, en lugar de un examen elaborado por el profesor. Conversación: <a href="https://share.gemini.google/s56nyoS3wzlZ">enlace compartido</a>.</p>
+<h2>4. Otro asistente</h2>
+<p>Como segundo asistente utilizamos Google Gemini para el meta-prompt. Lo que generó fue un tipo test interactivo para realizar nosotros en lugar de crear un examen teniendo en cuenta que estamos en el rol de profesor.</p>
+<p>Enlace: <a href="https://share.gemini.google/s56nyoS3wzlZ">https://share.gemini.google/s56nyoS3wzlZ</a></p>
 
-<h2>5. Rúbrica (1 a 5)</h2>
-<table>
-<tr><th>Respuesta</th><th>Adaptada a nuestros datos</th><th>Cumple las restricciones</th><th>Formato pedido</th><th>Cifras coherentes</th><th>Total</th></tr>
-<tr><td>Prompt débil (ChatGPT)</td><td>4</td><td>1</td><td>1</td><td>— (no hay cifras)</td><td>6</td></tr>
-<tr><td>Estructurado (ChatGPT)</td><td>5</td><td>5</td><td>5</td><td>5</td><td>20</td></tr>
-<tr><td>Meta-prompt (ChatGPT)</td><td>2</td><td>3</td><td>4</td><td>5</td><td>14</td></tr>
-<tr><td>Meta-prompt (Gemini)</td><td>4</td><td>2</td><td>3</td><td>5</td><td>14</td></tr>
+<h2>5. Rúbrica</h2>
+<table border="1">
+<tr>
+<th>Respuesta</th>
+<th>Adaptada a nuestros datos</th>
+<th>Cumple las restricciones</th>
+<th>Formato pedido</th>
+<th>Cifras coherentes</th>
+<th>Total</th>
+</tr>
+<tr>
+<td>Prompt débil (ChatGPT)</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>(no hay cifras)</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Estructurado (ChatGPT)</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Meta-prompt (ChatGPT)</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Meta-prompt (Gemini)</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td>5</td>
+<td>14</td>
+</tr>
 </table>
 
 <h2>6. Verificación</h2>
-<table>
-<tr><th>Afirmación de la IA</th><th>Resultado</th><th>Fuente</th></tr>
-<tr><td>La Constitución se aprobó el 9 de diciembre de 1931 y su art. 36 reconoció el voto a ciudadanos de ambos sexos.</td><td>Correcta</td><td><a href="https://www.congreso.es/es/cem/const1931">Congreso de los Diputados</a> · <a href="https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1931">Wikipedia</a></td></tr>
-<tr><td>El Frente Popular ganó las elecciones del 16 de febrero de 1936.</td><td>Correcta</td><td><a href="https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1936">Wikipedia</a></td></tr>
-<tr><td>El examen tiene 10 preguntas en 3 partes, 90 minutos y 10 puntos.</td><td>Comprobado sumando la tabla de tiempos y notas del examen</td><td>Conversación de ChatGPT (enlace del apartado 2)</td></tr>
+<table border="1">
+<tr>
+<th>Afirmación</th>
+<th>Resultado</th>
+<th>Fuente</th>
+</tr>
+<tr>
+<td>La Constitución se aprobó el 9 de diciembre de 1931 y reconoció el voto femenino en el artículo 36.</td>
+<td>Correcto</td>
+<td><a href="https://www.congreso.es/es/cem/const1931">Congreso de los Diputados</a></td>
+</tr>
+<tr>
+<td>El Frente Popular ganó las elecciones del 16 de febrero de 1936.</td>
+<td>Correcto</td>
+<td><a href="https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1936">Wikipedia</a></td>
+</tr>
+<tr>
+<td>El examen estructurado tiene 10 preguntas en 3 partes, dura 90 minutos y suma 10 puntos.</td>
+<td>Correcto (comprobado en la tabla del examen)</td>
+<td><a href="https://chatgpt.com/share/6b2553da-c0f8-83ed-9b0b-6436b353aed3">ChatGPT</a></td>
+</tr>
 </table>
 
-<h2>7. Comprobación del grupo: cinco fechas o nombres</h2>
-<table>
-<tr><th>Dato del examen</th><th>Lo que dice la fuente</th><th>¿Coincide?</th><th>Fuente</th></tr>
-<tr><td>Proclamación de la República: 14 de abril de 1931</td><td>Alfonso XIII abandona España y se proclama la República el 14 de abril de 1931, tras las municipales del 12 de abril.</td><td>Sí</td><td><a href="https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_Espa%C3%B1ola">Wikipedia</a></td></tr>
-<tr><td>Constitución aprobada el 9 de diciembre de 1931</td><td>Aprobada por las Cortes Constituyentes en esa fecha.</td><td>Sí</td><td><a href="https://www.congreso.es/es/cem/const1931">Congreso</a></td></tr>
-<tr><td>Niceto Alcalá-Zamora (presidente de la República) y Manuel Azaña (jefe del Gobierno)</td><td>Alcalá-Zamora, presidente desde diciembre de 1931. Azaña presidió el Gobierno de 1931 a 1933.</td><td>Sí</td><td><a href="https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_Espa%C3%B1ola">Wikipedia</a></td></tr>
-<tr><td>Revolución de Octubre de 1934 (Asturias)</td><td>Huelga general y revolución de octubre de 1934, con epicentro en Asturias, tras la entrada de la CEDA en el Gobierno.</td><td>Sí</td><td><a href="https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_Espa%C3%B1ola">Wikipedia</a></td></tr>
-<tr><td>Elecciones del 19 de noviembre de 1933</td><td>Primer voto femenino en elecciones generales y victoria del centroderecha (radicales y CEDA).</td><td>Sí</td><td><a href="https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_Espa%C3%B1ola">Wikipedia</a></td></tr>
+<h2>7. Comprobación del grupo (5 fechas o nombres)</h2>
+<table border="1">
+<tr>
+<th>Dato</th>
+<th>Comprobación</th>
+<th>Fuente</th>
+</tr>
+<tr>
+<td>Proclamación de la República: 14 de abril de 1931</td>
+<td>Correcto, se proclamó el 14 de abril tras las elecciones del 12 de abril.</td>
+<td><a href="https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_Espa%C3%B1ola">Wikipedia</a></td>
+</tr>
+<tr>
+<td>Constitución de 1931: 9 de diciembre de 1931</td>
+<td>Correcto, aprobada por las Cortes en esa fecha.</td>
+<td><a href="https://www.congreso.es/es/cem/const1931">Congreso</a></td>
+</tr>
+<tr>
+<td>Niceto Alcalá-Zamora y Manuel Azaña</td>
+<td>Correcto, presidente de la República y presidente del Gobierno en el bienio reformista.</td>
+<td><a href="https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_Espa%C3%B1ola">Wikipedia</a></td>
+</tr>
+<tr>
+<td>Revolución de Octubre de 1934</td>
+<td>Correcto, huelga general e insurrección en Asturias durante el bienio conservador.</td>
+<td><a href="https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_Espa%C3%B1ola">Wikipedia</a></td>
+</tr>
+<tr>
+<td>Elecciones del 19 de noviembre de 1933</td>
+<td>Correcto, primeras generales con voto femenino y victoria de la derecha (CEDA y radicales).</td>
+<td><a href="https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_Espa%C3%B1ola">Wikipedia</a></td>
+</tr>
 </table>
 
 <h2>8. Conclusión</h2>
-<p>Nuestra tabla muestra que lo que más mejoró el resultado fue el prompt estructurado: pasó de 6 puntos (prompt débil) a 20. Dar un rol, un formato y restricciones concretas (90 minutos, tres partes) hizo que ChatGPT cumpliera todo lo pedido. El meta-prompt sacó 14 en ChatGPT y 14 en Gemini. Empeoró porque nuestras respuestas al asistente (20 preguntas, una cada vez, sin respuestas) contradecían la restricción del grupo, y Gemini lo convirtió en un test interactivo en lugar de un examen. Aprendimos que un prompt bueno depende de que las instrucciones sean coherentes, y que un asistente distinto interpreta el mismo prompt de otra forma. Aun así, las fechas y los nombres hay que comprobarlos siempre: nosotros los verificamos en fuentes fiables y coincidían.</p>
-
-<h2>Uso de IA</h2>
-<p>Se usaron ChatGPT y Gemini como parte de la práctica (ver apartados 1 a 4). Además, una IA ayudó a revisar el trabajo y a redactar los apartados 6, 7 y 8. Las fuentes enlazadas las propuso la IA y las fechas y los nombres los hemos comprobado nosotros en ellas.</p>
-</body></html>
+<p>La tabla enseña que estos modelos lo que mas mejoró el resultado fue el prompt estructurado.El metaprompt sacó peor nota tanto en gemini como chatgpt Empeoró porque nuestras respuestas al asistente  contradecían la restricción del grupo, y Gemini lo convirtió en un test interactivo en lugar de un examen.Aprendimos que un prompt bueno depende de que las instrucciones sean coherentes y que las ias pueden interpretar de forma distinta un mismo prompt</p>
+</body>
+</html>
